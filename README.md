@@ -23,6 +23,10 @@ It includes three buttons to generate and load different amounts of data: 10K, 5
 
 Each button calls the `LoadData` method of the `DataGenerator` class. The method creates a collection of `Model` objects with randomized `XValue` and `YValue` values, then binds the collection to the chart's `FastLineSeries`.
 
+**Step 5:** Wait for the chart to finish rendering the generated data.
+
+Once the data source is assigned to the `FastLineSeries`, the chart begins rendering the data points. The timer continues running during this process and stops when the chart rendering is completed.
+
 **Step 6:** Read the elapsed loading time displayed after the series finishes rendering.
 
 ### Chart Loading Performance Output
